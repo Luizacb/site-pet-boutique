@@ -1,0 +1,95 @@
+TÍTULO DA PÁGINA
+Pet Boutique | Estilo e Elegância para Cães e Gatos
+
+--------------- Página -------------------
+
+1° SEÇÃO: Topo
+<p> Pet Boutique
+<a> Serviços
+<a> Sobre
+<a> Avaliações
+<a> Contato
+<a> Agendar
+
+2° SEÇÃO: Chamada principal
+<p> Pet shop boutique em Jacarepaguá
+<h1> Cuidado sofisticado para quem faz parte da família
+<p> Banho e tosa, veterinário, creche e passeios com a atenção que o seu pet merece, do primeiro ao último abano.
+<a> Agendar pelo WhatsApp
+<a> Conhecer serviços
+(imagem da logo, sem texto)
+
+3° SEÇÃO: Diferenciais
+<p> 2014
+<p> Desde 2014 cuidando de pets
+<p> 24h
+<p> De plantão veterinário
+<p> +3.500
+<p> Pets atendidos
+<p> 4,9
+<p> Nota média entre os tutores
+
+4° SEÇÃO: Serviços
+<h2> Tudo o que o seu pet precisa em um só lugar
+<p> Serviços feitos com calma, carinho e profissionais que conhecem cada fase da vida do seu pet.
+<h3> Banho & Tosa
+<p> Banho, hidratação e tosa feitos com produtos suaves e profissionais que conhecem cada raça.
+<h3> Veterinário 24h
+<p> Consultas, exames e vacinas com atendimento a qualquer hora, inclusive em emergências.
+<h3> Dog Walker
+<p> Passeios acompanhados por profissionais, no horário que combina com a sua rotina.
+<h3> Creche Pet
+<p> Um dia cheio de brincadeiras, descanso e carinho para o seu pet não ficar sozinho.
+<h3> Hotel Pet
+<p> Hospedagem confortável e supervisionada para você viajar com tranquilidade.
+<h3> Loja Premium
+<p> Rações, brinquedos e acessórios selecionados um a um para cães e gatos.
+
+5° SEÇÃO: Sobre
+(imagem da equipe, sem texto)
+<p> Nossa história
+<h2> Uma boutique feita por quem ama bicho
+<p> A Pet Boutique nasceu em 2014 de uma ideia simples: tratar cada pet como único. Aqui ninguém atende com pressa, e cada serviço é pensado para que o seu amigo se sinta em casa.
+<li> Atendimento com hora marcada
+<li> Profissionais parceiros certificados
+<li> Produtos escolhidos a dedo
+
+6° SEÇÃO: Avaliações
+<h2> Quem confia na Pet Boutique
+<p> ★★★★★ 4,9 · 312 avaliações no Google
+<p> ★★★★★
+<p> A Mel sempre volta do banho cheirosa e feliz. Dá para ver que a equipe trata cada pet com carinho de verdade.
+<p> Camila R.
+<p> Tutora da Mel
+<p> ★★★★★
+<p> Precisei de atendimento veterinário de madrugada e fui recebido na hora. Resolveram tudo com calma e atenção.
+<p> Rafael S.
+<p> Tutor do Thor
+<p> ★★★★★
+<p> A creche virou a parte favorita da semana do Bento. Ele chega animado e eu trabalho tranquila.
+<p> Juliana M.
+<p> Tutora do Bento
+<a> Deixar minha avaliação
+
+7° SEÇÃO: Marcas
+<h2> Marcas que a gente escolhe a dedo
+<p> Trabalhamos com marcas de confiança para oferecer qualidade e segurança ao seu pet.
+(seis logotipos de marcas, sem texto)
+
+8° SEÇÃO: Contato
+<p> Contato
+<h2> Venha conhecer a nossa casa
+<p> Endereço
+<p> Rua Victor Civita, 66 - Jacarepaguá, Rio de Janeiro - RJ
+<p> Horários
+<p> Seg. a sex., 8h às 19h<br>Sáb., 8h às 16h
+<p> Telefone
+<p> (21) 3000-0000
+<a> Chamar no WhatsApp
+(mapa do Google Maps, sem texto)
+
+9° SEÇÃO: Rodapé
+<p> Pet Boutique
+<p> Estilo e Elegância para Cães e Gatos
+(ícones do Facebook, Instagram e WhatsApp, sem texto)
+<p> Desenvolvido por Seu Nome

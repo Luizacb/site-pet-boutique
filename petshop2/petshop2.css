@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background-color: #faf6f0;
+    color: #4a5a55;
+}
+
+.topo {
+    padding: 20px 5%;
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo {
+    display: inline-block;
+    width: 28%;
+    font-family: 'Georgia', serif;
+    color: #1f3d36;
+    font-size: 26px;
+}
+
+.logo-imagem {
+    width: 30px;
+    margin-right: 10px;
+}
+
+.menu {
+    width: 70%;
+    display: inline-block;
+}
+
+.menu-link {
+    padding: 12px 24px;
+    color: #1f3d36;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.botao-menu {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 12px 24px;
+    background-color: #1f3d36;
+    font-size: 15px;
+    font-weight: bold;
+    color: #fff;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 40px 5% 90px;
+}
+
+.hero-texto {
+    padding-top: 40px;
+    margin-bottom: 40px;
+    margin-right: 12px;
+    text-align: left;
+    width: 48%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.hero-imagem {
+    display: inline-block;
+    width: 46%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 280px 280px 28px 28px;
+    border: 7px solid #0b2f21;
+    box-shadow: 0px 0px 20px #0b2f21;
+    vertical-align: middle;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #a9502c;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #f6e8e0;
+    padding: 8px 18px;
+    border-radius: 50px;
+    margin-bottom: 22px;
+}
+
+.titulo-hero {
+    font-family: 'Georgia', serif;
+    font-size: 48px;
+    font-weight: normal;
+    color: #1f3d36;
+    margin-bottom: 24px;
+}
+
+.destaque {
+    color: #c4623a;
+    font-style: italic;
+}
+
+.texto-hero {
+    font-size: 19px;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.botao {
+    display: inline-block;
+    color: #fff;
+    background-color: #1f3d36;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 16px 32px;
+    border-radius: 50px;
+    margin: 8px 12px 8px 0;
+    font-family: "Georgia", serif;
+}
+
+.botao-icone {
+    width: 20px;
+    margin-right: 10px;
+}
+
+.botao-contono {
+    display: inline-block;
+    border: 2px solid #1f3d36;
+    color: #1f3d36;
+    padding: 14px 30px;
+    border-radius: 50px;
+    margin: 8px 12px 8px 0;
+    font-family: "Georgia", serif;
+}
+
+.diferenciais {
+    background-color: #1f3d36;
+    padding: 50px 5%;
+}
+
+.diferencial {
+    width: 22%;
+    margin: 12px;
+    display: inline-block;
+}
+
+.numero {
+    font-size: 44px;
+    color: #f0b08c;
+    font-family: "Georgia", serif;
+    margin-bottom: 6px;
+}
+
+.legenda {
+    font-size: 15px;
+    color: #d2d8d7;
+    font-family: "Arial", serif;
+}
+
+.servicos {
+    padding: 90px 5%;
+}
+
+.titulo-secao{
+    font-family: "Georgia", serif;
+    font-size: 40px;
+    font-weight: normal;
+    color: #1f3d36;
+    margin-bottom: 16px;
+}
+
+.subtitulo-secao{
+    font-size: 18px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.card-servico{
+    width: 28%;
+    margin: 10px;
+    background-color: #ffff;
+    display:inline-block;
+    vertical-align: middle;
+    border-radius: 24px 24px 0px 0px;
+}
+
+.card-imagem{
+    width: 100%;
+    height: 240px;
+    border-radius: 24px 24px 0px 0px;
+    background-image: url(img/banho.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.titulo-card{
+    font-family: "Georgia", serif;
+    font-size: 24px;
+    font-weight: normal;
+    color: #1f3d36;
+    margin-bottom: 10px;
+}
+
+.texto-card{
+    font-size: 16px;
+}
+
+.card-texto{
+    padding: 24px;
+    min-height: 170px;
+}
+
+.sobre{
+    padding: 90px 5%;
+    background-color: #ffff;
+}
+
+.sobre-imagem{
+    width: 44%;
+    height: 500px;
+    margin-right: 40px;
+    border-radius: 20px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.sobre-texto{
+    width: 46%;
+    padding-top: 20px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.texto-sobre{
+    display: inline-block;
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+.lista-sobre{
+    list-style: none;
+
+}
+
+.item-sobre{
+    font-size: 17px;
+    font-weight: bold;
+    color: #1f3d36;
+    margin-bottom: 12px;
+}
+
+.avaliacoes{
+    padding: 90px 5%;
+    background-color: #efe6d8;
+}
+
+.resumo-avaliacoes{
+    margin-bottom: 50px;
+}
+
+.card-avaliacao{
+    border-radius: 24px;
+    padding: 28px;
+    width: 30%;
+    display: inline-block;
+    vertical-align: middle;
+    background-color: #ffff;
+    margin: 0 10px;
+    text-align: left;
+    font-family: "Georgia", sans-serif;
+}
+
+.estrelas-card{
+    font-size: 20px;
+    color: #c4623a;
+    margin-bottom: 14px;
+}
+.depoimento{
+    font-size: 17px;
+    font-family: "Georgia", serif;
+    font-style: italic;
+    color: #1f3d36;
+    min-height: 130px;
+    margin-bottom: 20px;
+}
+
+.nome-tutor{
+    font-size: 16px;
+    font-weight: bold;
+    color: #1f3d36;
+}
+
+.nome-pet{
+    font-size: 14px;
+}
+
+.botao-avaliacao{
+    margin-top: 40px;
+}
+
+.botao-contorno{
+    display: inline-block;
+    border: 2px solid #1f3d36;
+    color: #1f3d36;
+    padding: 16px 32px;
+    border-radius: 50px;
+    margin: 8px 12px 8px 0;
+    font-family: "Georgia", serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.marcas{
+    padding: 90px 5%;
+}
+
+.logo-marca{
+    width: 160px;
+    padding: 14px;
+    margin: 8px;
+    background-color: #ffff;
+    border-radius: 20px;
+    border: 1px solid #e4e8e7;
+    display: inline-block;
+}
+
+.contato{
+    padding: 90px 5%;
+    background-color: #efe6d8;
+}
+
+.contato-info{
+    width: 38%;
+    margin-right: 24px;
+    margin-bottom: 30px;
+    padding: 36px;
+    background-color: #ffff;
+    border-radius: 28px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.mapa{
+    width: 58%;
+    height: 400px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.titulo-contato{
+    font-family: "Georgia", serif;
+    font-size: 32px;
+    color: #1f3d36;
+    margin-bottom: 24px;
+}
+
+.rotulo{
+    font-size: 13px;
+    font-weight: bold;
+    color: #a9502c;
+    margin-bottom: 4px;
+}
+
+.dado{
+    font-size: 17px;
+    color: #1f3d36;
+    margin-bottom: 20px;
+}
+
+.mapa-iframe{
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 28px;
+}
+
+.rodape{
+    padding: 60px 5% 30px 5%;
+    background-color: #1f3d36;
+}
+
+.logo-rodape{
+    font-family: "Georgia", serif;
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 8px;
+}
+
+.logo-rodape-imagem{
+    width: 32px;
+    margin-right: 10px;
+}
+
+.slogan-rodape{
+    font-size: 20px;
+    color: #bcc5c3;
+    margin-bottom: 30px;
+}
+
+.redes-sociais{
+    margin-bottom: 40px;
+}
+
+.rede-social{
+    display: inline-block;
+    width: 52px;
+    height: 52px;
+    margin:0 8px;
+    padding: 13px;
+    background-color: #3a544e;
+    border-radius: 50%;
+}
+
+.rede-social-icone{
+    width: 100%;
+    height: 100%;
+} 
+
+.texto-rodape{
+    font-size: 13px;
+    font-weight: bold;
+    color: #a5b1af;
+    padding-top: 24px;
+    border-top: 1px solid #415a54;
+}
